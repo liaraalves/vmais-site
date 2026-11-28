@@ -910,3 +910,6 @@ body:has(#nav.open) .mbar{display:none}
 .cl-video figcaption{margin-top:12px;color:var(--ink-2);font-size:.95rem}
 .cl-video figcaption b{color:var(--folha);margin-right:6px}
 @media (max-width:600px){.cl-tela{border-radius:18px}.cl-play span{width:64px;height:64px}.cl-play span::before{border-width:12px 0 12px 20px;margin-left:5px}}
+/* páginas de vacina simplificadas: 3 cartões em "Para quem" */
+.vm .grid4.g3{grid-template-columns:repeat(3,1fr)}
+@media (max-width:760px){.vm .grid4.g3{grid-template-columns:1fr}}
