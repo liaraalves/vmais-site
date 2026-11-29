@@ -917,3 +917,6 @@ body:has(#nav.open) .mbar{display:none}
 /* "Onde vacinar" com 2 painéis (sem "Na sua empresa") */
 .vm .split3.split2{grid-template-columns:repeat(2,1fr)}
 @media (max-width:760px){.vm .split3.split2{grid-template-columns:1fr}}
+
+/* "Antes de vacinar" só com o painel de quem não deve tomar */
+.vm .care.care1{grid-template-columns:1fr}
