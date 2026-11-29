@@ -913,3 +913,7 @@ body:has(#nav.open) .mbar{display:none}
 /* páginas de vacina simplificadas: 3 cartões em "Para quem" */
 .vm .grid4.g3{grid-template-columns:repeat(3,1fr)}
 @media (max-width:760px){.vm .grid4.g3{grid-template-columns:1fr}}
+
+/* "Onde vacinar" com 2 painéis (sem "Na sua empresa") */
+.vm .split3.split2{grid-template-columns:repeat(2,1fr)}
+@media (max-width:760px){.vm .split3.split2{grid-template-columns:1fr}}
