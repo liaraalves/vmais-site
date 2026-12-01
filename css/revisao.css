@@ -931,3 +931,13 @@ body:has(#nav.open) .mbar{display:none}
 .ap-video figcaption{max-width:420px;color:var(--muted,#55615a)}
 .ap-video figcaption b{display:block;color:var(--ink,#0b2a14);font-size:1.05rem;margin-bottom:2px}
 .ap-video .dv-video{width:min(340px,100%)}
+
+/* Aplica+ (01/12/2026): 7 serviços da arte + nota da prescrição */
+.ap-servicos.ap7{grid-template-columns:repeat(4,1fr)}
+.ap-servicos b .ap-ast,.ap-nota .ap-ast{color:var(--ouro,#c9a227);font-weight:800}
+.ap-servicos li.ap-nota{background:var(--tint);box-shadow:none;justify-content:center;gap:10px}
+.ap-nota p{margin:0;color:var(--ink-2)}
+.ap-nota p:first-child{color:var(--ink);font-weight:600}
+.ap-nota a{color:var(--folha);font-weight:600}
+@media (max-width:1020px){.ap-servicos.ap7{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:600px){.ap-servicos.ap7{grid-template-columns:1fr}}
