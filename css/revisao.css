@@ -941,3 +941,6 @@ body:has(#nav.open) .mbar{display:none}
 .ap-nota a{color:var(--folha);font-weight:600}
 @media (max-width:1020px){.ap-servicos.ap7{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:600px){.ap-servicos.ap7{grid-template-columns:1fr}}
+
+/* faixa de conservação ocupando a linha toda nas páginas com caixa ilustrada (01/12/2026) */
+.chips .chip.full{grid-column:1/-1}
