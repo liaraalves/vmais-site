@@ -20,12 +20,12 @@ $('#nav').addEventListener('click',e=>e.stopPropagation());
 
 
 const CAMP={
-  dengue:{nome:"vacina da dengue",tl:[["Agora","Conversa inicial e proposta"],["Outubro","Divulgação interna e inscrições"],["Novembro","1ª dose na empresa"],["Fevereiro","2ª dose e relatório final"]]},
-  gripe:{nome:"vacina da gripe",tl:[["Agora","Reserva das doses da próxima campanha"],["Fevereiro","Divulgação interna e inscrições"],["Março e abril","Vacinação na empresa, com a vacina do ano"],["Depois","Lista de vacinados e relatório"]]},
+  dengue:{nome:"vacina da dengue",tl:[["Agora","Conversa inicial e proposta"],["Antes da 1ª dose","Divulgação interna e inscrições"],["1ª etapa","1ª dose na empresa"],["2ª etapa","2ª dose e relatório final"]]},
+  gripe:{nome:"vacina da gripe 2027",tl:[["Agora","Reserva das doses da vacina 2027"],["Antes da campanha","Divulgação interna e inscrições"],["Com a vacina 2027","Vacinação na empresa"],["Depois","Lista de vacinados e relatório"]]},
   bio:{nome:"vacinas para riscos biológicos do PGR",tl:[["Agora","Conversa com o SESMT sobre os riscos de cada função"],["Semana 1","Proposta com as vacinas indicadas"],["Semanas 2 a 4","Vacinação na empresa"],["Depois","Lista de vacinados e relatório para o PGR"]]},
   outra:{nome:"campanha personalizada",tl:[["Agora","Conversa inicial sobre a equipe e os objetivos"],["Semana 1","Proposta com vacinas e datas"],["Combinado","Vacinação na empresa"],["Depois","Lista de vacinados e relatório"]]}
 };
-let camp="dengue";
+let camp="gripe";
 function plan(){
   const n=+$('#nEmp').value;$('#nOut').textContent=n>=1000?'1.000 ou mais':n;
   const c=CAMP[camp];
