@@ -1,6 +1,36 @@
 {
  "redirects": [
   {
+   "source": "/vacinas/pneumococica-13.html",
+   "destination": "/vacinas/pneumococica-15.html",
+   "permanent": true
+  },
+  {
+   "source": "/vacinas/pneumococica-13/",
+   "destination": "/vacinas/pneumococica-15.html",
+   "permanent": true
+  },
+  {
+   "source": "/vacinas/pneumococica-13",
+   "destination": "/vacinas/pneumococica-15.html",
+   "permanent": true
+  },
+  {
+   "source": "/vacinas/pneumococica-23.html",
+   "destination": "/vacinas/pneumococica-20.html",
+   "permanent": true
+  },
+  {
+   "source": "/vacinas/pneumococica-23/",
+   "destination": "/vacinas/pneumococica-20.html",
+   "permanent": true
+  },
+  {
+   "source": "/vacinas/pneumococica-23",
+   "destination": "/vacinas/pneumococica-20.html",
+   "permanent": true
+  },
+  {
    "source": "/sobre-nos/",
    "destination": "/sobre.html",
    "permanent": true

@@ -34,10 +34,8 @@ const V=[
  {n:'Meningite ACWY',m:'Menveo · Nimenrix',s:'meningite-acwy',c:'MA',p:'Meningite e infecções pelos meningococos A, C, W e Y.',q:'Bebês, crianças, adolescentes e adultos.',d:'Esquema conforme a idade, com reforços.',t:['bebe','crianca','adolescente','adulto','viajante'],k:'meningococica meningococo viagem'},
  {n:'Meningite B',m:'Bexsero',s:'meningite-b',c:'MB',p:'Meningite e infecções pelo meningococo B.',q:'De 2 meses a 50 anos.',d:'Esquema conforme a idade.',t:['bebe','crianca','adolescente','adulto'],k:'meningococica meningococo bexsero'},
  {n:'Pentavalente acelular',m:'Infanrix Penta',s:'pentavalente',c:'PT',p:'Difteria, tétano, coqueluche, poliomielite e Haemophilus influenzae tipo b.',q:'De 2 meses a 5 anos.',d:'3 doses nos primeiros 6 meses e reforço no 2º ano de vida.',t:['bebe','crianca'],k:'polio hib coqueluche'},
- {n:'Pneumocócica 13',m:'Prevenar 13',s:'pneumococica-13',c:'P13',p:'Pneumonia, meningite e otite causadas por 13 tipos de pneumococo.',q:'A partir de 6 semanas de vida, sem idade máxima.',d:'Bebês: 3 doses e reforço. Adultos: dose única.',t:['bebe','crianca','adulto','idoso'],k:'pneumonia pneumococo otite prevenar 13'},
  {n:'Pneumocócica 15',m:'Vaxneuvance',s:'pneumococica-15',c:'P15',p:'Pneumonia, meningite e otite causadas por 15 tipos de pneumococo.',q:'Bebês a partir de 6 semanas, crianças e adultos.',d:'Esquema conforme a idade.',t:['bebe','crianca','adulto','idoso'],k:'pneumonia pneumococo otite vaxneuvance'},
  {n:'Pneumocócica 20',m:'Prevenar 20',s:'pneumococica-20',c:'P',p:'Pneumonia, meningite e otite causadas por 20 tipos de pneumococo.',q:'Bebês e adultos, principalmente a partir de 60 anos.',d:'Adultos: dose única. Bebês: 2 ou 3 doses e reforço.',t:['bebe','crianca','adulto','idoso'],k:'pneumonia pneumococo otite prevenar'},
- {n:'Pneumocócica 23',m:'Pneumovax 23',s:'pneumococica-23',c:'P23',p:'Pneumonia e outras infecções por 23 tipos de pneumococo.',q:'Pessoas a partir de 60 anos e grupos de risco, como complemento das vacinas conjugadas.',d:'Conforme o esquema com a vacina conjugada.',t:['adulto','idoso'],k:'pneumonia pneumococo'},
  {n:'Rotavírus pentavalente',m:'RotaTeq',s:'rotavirus',c:'R',p:'Diarreia grave causada pelo rotavírus.',q:'Bebês: 1ª dose entre 6 e 12 semanas, última até 32 semanas.',d:'3 doses pela boca, aos 2, 4 e 6 meses.',t:['bebe'],k:'diarreia gotinha oral'},
  {n:'Tríplice viral',m:'M-M-R II',s:'triplice-viral',c:'TV',p:'Sarampo, caxumba e rubéola.',q:'A partir de 12 meses, e adultos que não completaram o esquema.',d:'2 doses ao longo da vida.',t:['bebe','crianca','adolescente','adulto','empresa'],k:'sarampo caxumba rubeola scr'},
  {n:'Tetraviral',m:null,s:'tetraviral',c:'TT',p:'Sarampo, caxumba, rubéola e catapora.',q:'Crianças a partir de 12 meses.',d:'Conforme o calendário infantil.',t:['bebe','crianca'],k:'sarampo caxumba rubeola catapora varicela scrv'},
@@ -68,8 +66,7 @@ $('#qClear').addEventListener('click',()=>{$('#q').value='';q='';$('#qClear').hi
 $$('#sug button').forEach(b=>b.addEventListener('click',()=>{$('#q').value=b.textContent==='Pneumonia'?'pneumo':b.dataset.q;q=$('#q').value;$('#qClear').hidden=false;render();$('.vx-list').scrollIntoView({behavior:'smooth'})}));
 function setFase(f){fase=FASES[f]?f:'todas';$$('#fases .chip').forEach(c=>c.setAttribute('aria-pressed',c.dataset.f===fase));render()}
 $$('#fases .chip').forEach(c=>c.addEventListener('click',()=>{setFase(c.dataset.f);try{history.replaceState(null,'',fase==='todas'?location.pathname:'#'+fase)}catch(e){}}));
-setFase(location.hash.slice(1));
-addEventListener("hashchange",()=>setFase(location.hash.slice(1)));
+setFase('todas');
 
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
 $$('.reveal').forEach(el=>io.observe(el));
