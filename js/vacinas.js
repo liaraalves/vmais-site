@@ -42,7 +42,7 @@ const V=[
  {n:'Varicela',m:null,s:'varicela',c:'VA',p:'Catapora (varicela).',q:'A partir de 12 meses, e quem nunca teve catapora.',d:'2 doses.',t:['bebe','crianca','adolescente','adulto'],k:'catapora'},
  {n:'Hepatite A',m:'Vaqta',s:'hepatite-a',c:'HA',p:'Hepatite A, transmitida por água e alimentos contaminados.',q:'Adultos.',d:'2 doses, com 6 meses ou mais entre elas.',t:['adulto','viajante','empresa'],k:'hepatite a vaqta figado viagem'},
  {n:'Hepatite A e B',m:'Twinrix',s:'hepatite-a-b',c:'HAB',p:'Hepatites A e B em uma só vacina.',q:'A partir de 1 ano, para quem não tem as duas proteções.',d:'A partir de 16 anos, 3 doses. De 1 a 15 anos, 2 doses.',t:['crianca','adolescente','adulto','viajante','empresa'],k:'hepatite a b twinrix combinada figado hepatite b hepatite a'},
- {n:'Nirsevimabe (Beyfortus)',m:'Beyfortus',s:'nirsevimabe',c:'NV',p:'Anticorpo pronto que protege o bebê contra a bronquiolite pelo VSR.',q:'Recém-nascidos e bebês na primeira temporada do VSR, e crianças de risco na segunda.',d:'Dose única por temporada.',t:['bebe'],k:'vsr bronquiolite anticorpo monoclonal beyfortus nirsevimabe bebe'},
+ {n:'Nirsevimabe (Beyfortus)',m:'Beyfortus',s:'nirsevimabe',c:'NV',p:'Anticorpo pronto que protege o bebê contra a bronquiolite pelo VSR.',q:'Recém-nascidos e bebês na primeira temporada do VSR, e crianças de risco na segunda.',d:'1 dose conforme o peso (0,5 mL ou 1 mL). 2ª temporada: 2 doses.',t:['bebe'],k:'vsr bronquiolite anticorpo monoclonal beyfortus nirsevimabe bebe'},
 ];
 const norm=s=>(s||'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
 const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));

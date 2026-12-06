@@ -15,7 +15,7 @@
 - As indicações seguem os calendários da SBIm e do Ministério da Saúde; a enfermagem confirma cada indicação no atendimento
 
 ## Vacinas
-- [Nirsevimabe para Bebês contra o VSR](https://www.vmaisvacinas.com.br/vacinas/nirsevimabe/): Nirsevimabe (Beyfortus) em Fortaleza: anticorpo em dose única que protege o bebê contra a bronquiolite pelo VSR na primeira temporada. VMais Vacinas, na clínica ou em casa.
+- [Nirsevimabe para Bebês contra o VSR](https://www.vmaisvacinas.com.br/vacinas/nirsevimabe/): Nirsevimabe (Beyfortus) em Fortaleza: anticorpo que protege o bebê contra a bronquiolite pelo VSR. Dose conforme o peso: 0,5 mL ou 1 mL.
 - [Vacina Hexavalente](https://www.vmaisvacinas.com.br/vacinas/hexavalente/): Protege contra difteria, tétano, coqueluche, poliomielite, Haemophilus influenzae tipo b e hepatite B. Por ser acelular, costuma causar menos febre e dor d
 - [Vacina Pentavalente](https://www.vmaisvacinas.com.br/vacinas/pentavalente/): Protege contra difteria, tétano, coqueluche, poliomielite e Haemophilus influenzae tipo b. É usada no esquema do bebê e no reforço da primeira infância.
 - [Vacina Pneumocócica 15](https://www.vmaisvacinas.com.br/vacinas/pneumococica-15/): Vacina conjugada contra 15 sorotipos de pneumococo, indicada para bebês a partir de 6 semanas de vida e para adultos. Protege contra pneumonia, meningite e
