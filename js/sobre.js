@@ -32,7 +32,7 @@ const ROTA=[
   {t:'Chegada à clínica',tag:'Recebimento',p:'As vacinas chegam do fornecedor em transporte refrigerado. Na chegada, as doses vão direto para a refrigeração da clínica, sem ficar esperando em temperatura ambiente.'},
   {t:'Guardada entre +2 °C e +8 °C',tag:'Armazenamento',p:'Na clínica, as vacinas ficam em equipamento de refrigeração próprio para imunobiológicos, sempre dentro da faixa de +2 °C a +8 °C, que é a indicada para elas.'},
   {t:'Se faltar energia',tag:'Gerador',p:'Queda de energia não interrompe o frio. A VMais tem geradores que assumem a refrigeração, para as doses continuarem na faixa segura. Teste no termômetro ao lado.'},
-  {t:'Até você',tag:'Aplicação',p:'A dose só sai da refrigeração na hora de aplicar. Para vacinar em casa ou na empresa, ela viaja em caixa térmica, preparada para manter a temperatura até a aplicação.'}
+  {t:'Até você',tag:'Aplicação',p:'A dose só sai da refrigeração na hora de aplicar. Para vacinar em casa ou na empresa, ela viaja em equipamento térmico, preparado para manter a temperatura até a aplicação.'}
 ];
 let rIdx=0,rTimer=null,auto=!RM;
 function rota(i){
