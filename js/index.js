@@ -50,7 +50,8 @@ const VAC=[
   ["Pneumocócica 20","Crianças e 60+","Protege contra pneumonia e outras infecções por pneumococo.",["Dose única para adultos","Bebês: 2 ou 3 doses e reforço"],"pneumococica-20"],
   ["VSR (Arexvy)","Adultos e 60+","Previne a doença respiratória pelo vírus sincicial respiratório, inclusive a grave.",["Dose única","A partir de 18 anos"],"vsr"],
   ["VSR (Abrysvo)","Gestantes e 60+","Na gestação, protege o bebê do nascimento até os 6 meses.",["Dose única","Gestantes e 60+"],"abrysvo"],
-  ["Gripe","A partir de 6 meses","A vacina muda todo ano para acompanhar o vírus.",["1 dose por ano","Alta dose para 60+"],"gripe"]
+  ["Gripe tetravalente","A partir de 6 meses","A vacina muda todo ano para acompanhar o vírus.",["1 dose por ano","A partir de 6 meses"],"gripe"],
+  ["Gripe alta dose","60+","4 vezes mais antígeno que a vacina de dose padrão.",["1 dose por ano","A partir de 60 anos"],"gripe-alta-dose"]
 ];
 $('#vgrid').innerHTML=VAC.map(v=>`<button class="flip reveal" aria-pressed="false" aria-label="${v[0]}: toque para ver as doses"><div class="inner">
  <div class="face front"><div class="tagline">${v[1]}</div><h3>${v[0]}</h3><p class="who">${v[2]}</p><span class="turn">Toque para virar ↻</span></div>
