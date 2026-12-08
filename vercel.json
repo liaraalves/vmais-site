@@ -112,7 +112,7 @@
   },
   {
    "source": "/lp-abrysvo/",
-   "destination": "/vacinas/vsr.html",
+   "destination": "/vacinas/abrysvo.html",
    "permanent": true
   },
   {
@@ -147,7 +147,7 @@
   },
   {
    "source": "/vacinas/abrysvo/",
-   "destination": "/vacinas/vsr.html",
+   "destination": "/vacinas/abrysvo.html",
    "permanent": true
   },
   {
@@ -282,7 +282,7 @@
   },
   {
    "source": "/lp-abrysvo",
-   "destination": "/vacinas/vsr.html",
+   "destination": "/vacinas/abrysvo.html",
    "permanent": true
   },
   {
@@ -317,7 +317,7 @@
   },
   {
    "source": "/vacinas/abrysvo",
-   "destination": "/vacinas/vsr.html",
+   "destination": "/vacinas/abrysvo.html",
    "permanent": true
   },
   {
