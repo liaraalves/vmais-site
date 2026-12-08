@@ -439,6 +439,36 @@
    "source": "/sobre/",
    "destination": "/sobre.html",
    "permanent": false
+  },
+  {
+   "source": "/vacina-sem-choro-conheca-o-buzzy-nosso-aliado-para-uma-vacinacao-mais-tranquila/",
+   "destination": "/blog-buzzy.html",
+   "permanent": true
+  },
+  {
+   "source": "/vacina-sem-choro-conheca-o-buzzy-nosso-aliado-para-uma-vacinacao-mais-tranquila",
+   "destination": "/blog-buzzy.html",
+   "permanent": true
+  },
+  {
+   "source": "/vacina-contra-herpes-zoster-pode-reduzir-risco-de-demencia-em-mulheres-entenda-o-estudo-e-o-que-isso-representa-para-sua-saude/",
+   "destination": "/blog-herpes-zoster-demencia.html",
+   "permanent": true
+  },
+  {
+   "source": "/vacina-contra-herpes-zoster-pode-reduzir-risco-de-demencia-em-mulheres-entenda-o-estudo-e-o-que-isso-representa-para-sua-saude",
+   "destination": "/blog-herpes-zoster-demencia.html",
+   "permanent": true
+  },
+  {
+   "source": "/entenda-a-importancia-de-manter-seu-esquema-vacinal-em-dia/",
+   "destination": "/blog-esquema-vacinal-em-dia.html",
+   "permanent": true
+  },
+  {
+   "source": "/entenda-a-importancia-de-manter-seu-esquema-vacinal-em-dia",
+   "destination": "/blog-esquema-vacinal-em-dia.html",
+   "permanent": true
   }
  ],
  "headers": [
