@@ -24,7 +24,7 @@ const FASES={bebe:'Bebês',crianca:'Crianças',adolescente:'Adolescentes',adulto
 const V=[
  {n:'Dengue',m:'Qdenga',s:'dengue',c:'D',p:'Dengue causada pelos quatro sorotipos do vírus.',q:'Pessoas de 4 a 60 anos.',d:'2 doses, com 3 meses entre elas.',t:['crianca','adolescente','adulto','empresa'],k:'aedes mosquito'},
  {n:'VSR (Arexvy)',m:'Arexvy',s:'vsr',c:'V',p:'Doença do trato respiratório inferior pelo vírus sincicial respiratório, inclusive a forma grave.',q:'Adultos a partir de 18 anos. A SBIm recomenda como rotina a partir de 70 anos, e de 60 a 69 para quem tem maior risco.',d:'Dose única.',t:['idoso','adulto'],k:'virus sincicial respiratorio bronquiolite pneumonia'},
- {n:'VSR (Abrysvo)',m:'Abrysvo',s:'vsr',c:'V',p:'Doença do trato respiratório inferior pelo VSR. Na gestação, protege o bebê do nascimento aos 6 meses.',q:'Pessoas a partir de 60 anos, adultos de 18 a 59 anos com alto risco e gestantes entre 24 e 36 semanas.',d:'Dose única.',t:['idoso','adulto','gestante'],k:'virus sincicial respiratorio bronquiolite gestacao'},
+ {n:'VSR (Abrysvo)',m:'Abrysvo',s:'vsr',h:'#abrysvo',c:'V',p:'Doença do trato respiratório inferior pelo VSR. Na gestação, protege o bebê do nascimento aos 6 meses.',q:'Pessoas a partir de 60 anos, adultos de 18 a 59 anos com alto risco e gestantes entre 24 e 36 semanas.',d:'Dose única.',t:['idoso','adulto','gestante'],k:'virus sincicial respiratorio bronquiolite gestacao'},
  {n:'dTpa',m:'Refortrix',s:'dtpa',c:'TB',p:'Difteria, tétano e coqueluche.',q:'Adolescentes, adultos, pessoas 60+ e gestantes, em cada gestação.',d:'Reforço a cada 10 anos. Gestantes: uma dose a cada gestação.',t:['adolescente','adulto','idoso','gestante','empresa'],k:'triplice bacteriana coqueluche tetano difteria'},
  {n:'Febre amarela',m:'Stamaril',s:'febre-amarela',c:'FA',p:'Febre amarela.',q:'A partir de 9 meses e viajantes para áreas com circulação do vírus.',d:'Esquema conforme a idade e o histórico de vacinas.',t:['bebe','crianca','adolescente','adulto','viajante'],k:'viagem'},
  {n:'Gripe',m:'Fluarix Tetra · Efluelda',s:'gripe',c:'G',p:'Gripe (influenza). A composição é atualizada todo ano.',q:'A partir de 6 meses. Para 60+, existe a versão de alta dose.',d:'1 dose por ano. Crianças até 8 anos que nunca tomaram: 2 doses na primeira vez.',t:['idoso','gestante','bebe','crianca','adolescente','adulto','empresa'],k:'influenza tetravalente trivalente efluelda alta dose'},
@@ -52,7 +52,7 @@ function waMsg(v){return WA+encodeURIComponent(`Olá! Vim pelo site e quero sabe
 function render(){
   const nq=norm(q);
   const list=V.filter(v=>(fase==='todas'||v.t.includes(fase))&&(!nq||norm([v.n,v.m,v.p,v.k].join(' ')).includes(nq)));
-  $('#grid').innerHTML=list.map((v,i)=>`<a class="vc" href="vacinas/${v.s}.html" style="animation-delay:${Math.min(i,12)*35}ms">
+  $('#grid').innerHTML=list.map((v,i)=>`<a class="vc" href="vacinas/${v.s}.html${v.h||''}" style="animation-delay:${Math.min(i,12)*35}ms">
     <div class="top"><div>${v.m&&v.m!==v.n?`<div class="brand">${esc(v.m)}</div>`:''}<h3>${hl(v.n)}</h3></div></div>
     <p class="prev">${hl(v.p)}</p>
     <div class="meta">${v.t.filter(t=>t!=='empresa').slice(0,4).map(t=>`<span>${FASES[t]}</span>`).join('')}</div>

@@ -963,3 +963,8 @@ body:has(#nav.open) .mbar{display:none}
 .grid4.g3.g2h{grid-template-columns:repeat(2,minmax(0,1fr))}@media(max-width:700px){.grid4.g3.g2h{grid-template-columns:1fr}}
 
 .acta.mpox-contato p{color:rgba(255,255,255,.86);margin:.6em 0 0;line-height:1.6}.acta.mpox-contato a{color:#f1d77e;text-decoration:underline}
+
+.vm .pbox.lands{height:auto!important;width:min(92vw,440px)}.vm .pstage.split.lands{--bw:250px!important}.vm .pstage.split .pbox.lands{width:100%}.vm .pbox.lands .pdot{display:none}.vm .pbox.lands .ptilt{height:auto}.vm .pbox.lands .ptilt img{width:100%;height:auto}
+.cx-troca{display:flex;gap:8px;justify-content:center;margin:14px auto 0;position:relative;z-index:3}.vm .pstage.split .cx-troca{grid-column:1;grid-row:2;flex-wrap:wrap;justify-content:center;margin-top:26px}.cx-troca button{white-space:nowrap}
+.cx-troca button{font:inherit;font-size:13px;padding:7px 14px;border-radius:999px;border:1px solid rgba(241,215,126,.55);background:transparent;color:#f4efe2;cursor:pointer}
+.cx-troca button.on{background:linear-gradient(90deg,#b8902c,#f1d77e,#b8902c);color:#1b1b12;border-color:transparent;font-weight:600}
